@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Workspace</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #065f7a;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 10vh;
+        }
+        
+        /* 将搜索框包裹在一起并设置间距 */
+        .search-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px; /* 两个搜索框之间的间距 */
+            margin-bottom: 60px;
+        }
+
+        form {
+            margin: 0;
+        }
+
+        input[type="text"] {
+            width: 500px;
+            padding: 12px 20px;
+            border: 1px solid #cccccc85;
+            border-radius: 24px;
+            font-size: 16px;
+            outline: none;
+            transition: box-shadow 0.3s;
+        }
+
+        /* 鼠标点击搜索框时的阴影效果 */
+        input[type="text"]:focus {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-color: #aaa;
+        }
+
+        .container {
+            display: flex;
+            gap: 40px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            width: 250px;
+        }
+        .card h3 {
+            margin-top: 0;
+            font-size: 18px;
+            color: #555;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        a {
+            text-decoration: none;
+            color: #0066cc;
+            font-weight: 500;
+        }
+        a:hover {
+            color: #004499;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <form action="https://www.bing.com/search" method="get" target="_blank">
+            <input type="text" name="q" placeholder="Bing search..." autofocus>
+        </form>
+        
+        <form action="https://www.baidu.com/s" method="get" target="_blank">
+            <input type="text" name="wd" placeholder="Baidu search...">
+        </form>
+        <form action="https://www.google.com/search" method="get" target="_blank">
+            <input type="text" name="q" placeholder="Google search...">
+        </form>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h3>科研</h3>
+            <ul>
+                <li><a href="https://arxiv.org/" target="_blank">arXiv</a></li>
+                <li><a href="https://webofscience.clarivate.cn/wos/alldb/basic-search" target="_blank">Web of Science</a></li>
+                <li><a href="https://scholar.google.com/" target="_blank">谷歌 scholar</a></li>
+                <li><a href="https://gemini.google.com/app?utm_medium=paid-media&utm_campaign=gemini_3_pro_sitelink&gclsrc=aw.ds&gad_source=1&gad_campaignid=20108148196&gbraid=0AAAAApk5BhnNSOfCT040uM0Xu_9qEvjSQ&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLs6_zLl9dNec_hauLLtGMgdbHr9Z80rMlPLFmcBx1dsf-mlvxRhtN8aAv2dEALw_wcB" target="_blank">Google Gemini</a></li>
+                <li><a href="https://chatgpt.com/" target="_blank">Chat GPT</a></li>
+                <li><a href="https://claude.ai/new" target="_blank">Claude</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>其他</h3>
+            <ul>
+                <li><a href="https://mail.nju.edu.cn/" target="_blank">nju邮箱</a></li>
+                <li><a href="https://email.163.com/#module=welcome.WelcomeModule%7C%7B%7D" target="_blank">163邮箱</a></li>
+                <li><a href="https://www.onelap.cn/index.html" target="_blank">顽鹿运动</a></li>
+                <li><a href="https://github.com/" target="_blank">github</a></li>
+                
+                
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>娱乐</h3>
+            <ul>
+                <li><a href="https://weread.qq.com/web/shelf" target="_blank">微信读书</a></li>
+                <li><a href="https://www.douyin.com/?recommend=1" target="_blank">抖音</a></li>
+                <li><a href="https://www.taobao.com/" target="_blank">淘宝</a></li>
+                <li><a href="https://zxdy91.com/" target="_blank">555 电影</a></li>
+                <li><a href="http://www.80zw.la/" target="_blank">八零小说下载</a></li>
+                
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
